@@ -236,7 +236,11 @@
   "dia|FOMC Meeting Minutes|2026-11-18 19:00:00+00:00",
   "hora|FOMC Meeting Minutes|2026-11-18 19:00:00+00:00",
   "dia|Core PCE Price Index m/m|2026-11-25 13:30:00+00:00",
-  "dia|Prelim GDP q/q|2026-11-25 13:30:00+00:00"
+  "dia|Prelim GDP q/q|2026-11-25 13:30:00+00:00",
+  "hora|Federal Funds Rate|2026-12-09 19:00:00+00:00",
+  "hora|FOMC Economic Projections|2026-12-09 19:00:00+00:00",
+  "hora|FOMC Statement|2026-12-09 19:00:00+00:00",
+  "hora|FOMC Press Conference|2026-12-09 19:30:00+00:00"
  ],
  "weeks_sent": [
   "2026-46",
@@ -244,5 +248,5 @@
   "2026-48",
   "2026-49"
  ],
- "last_run": "2026-12-09T05:03+00:00"
+ "last_run": "2026-12-09T18:53+00:00"
 }
