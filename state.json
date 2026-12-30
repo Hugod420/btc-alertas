@@ -449,7 +449,8 @@
   "hora|FOMC Press Conference|2026-12-09 19:30:00+00:00",
   "dia|Core PCE Price Index m/m|2026-12-23 13:30:00+00:00",
   "dia|Final GDP q/q|2026-12-23 13:30:00+00:00",
-  "dia|FOMC Meeting Minutes|2026-12-30 19:00:00+00:00"
+  "dia|FOMC Meeting Minutes|2026-12-30 19:00:00+00:00",
+  "hora|FOMC Meeting Minutes|2026-12-30 19:00:00+00:00"
  ],
  "weeks_sent": [
   "2026-46",
@@ -460,5 +461,5 @@
   "2026-51",
   "2026-52"
  ],
- "last_run": "2026-12-30T10:46+00:00"
+ "last_run": "2026-12-30T18:11+00:00"
 }
